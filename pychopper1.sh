@@ -1,10 +1,11 @@
 #!/bin/bash
-
+set -Eeuo pipefail
 # Define base directory path
-base_path="/bigdrive/Sarah/merged_fastq_pass"
+base_path="/home/ade/Troy/Davis"
 
-# Find only files named "*.merged.fastq.gz" within barcode05 to barcode24
-for i in {05..24}; do
+# Find only files named "*_combinedReads.fastq.gz" within barcode01 to barcode14, remeber the name of the file 
+# whether there is combineReads i teh name or not
+for i in {01..24}; do
     barcode_dir="$base_path/barcode$i"
 
     # Ensure the barcode directory exists
@@ -14,7 +15,7 @@ for i in {05..24}; do
     fi
 
     # Find the combined FASTQ file
-    file="$barcode_dir/barcode${i}.merged.fastq.gz"
+    file="$barcode_dir/barcode${i}.fastq.gz"
 
     # Ensure the file exists before processing
     if [ ! -f "$file" ]; then
@@ -37,7 +38,7 @@ for i in {05..24}; do
     stats="$output_dir/$(basename "${base}").pychopperStats.tsv"
 
     # Run pychopper and check for errors
-    pychopper -U -k PCB114 -m phmm -t 28 -r "$report" -S "$stats" "$file" "$output"
+    pychopper -U -k PCB114 -m phmm -t 20 -r "$report" -S "$stats" "$file" "$output"
     if [[ $? -ne 0 ]]; then
         echo "Error processing $file with pychopper" >&2
         exit 1
