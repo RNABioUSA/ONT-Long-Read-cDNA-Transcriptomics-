@@ -6,7 +6,7 @@ This is a review package for the historical analysis. Start with the workflow be
 
 ## Data and review materials
 
-The manuscript lists [GEO series GSE355056](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE355056). Access to the deposit was unconfirmed when this package was prepared. If the series is unavailable, request reviewer access and the accompanying files from the manuscript's lead contact. The biological sample and library metadata, raw FASTQs, exact count tables, and final plotting inputs are maintained separately from Git.
+Reviewers can access [GEO series GSE355056](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE355056) with a reviewer token. Request the token and any accompanying files from the manuscript's lead contact. The repository contains the analysis code, documentation, and a historical annotation resource. Manuscript files, figures, and study data are maintained separately.
 
 The historical host script expects `Sample1.tsv` with `files`, `names`, and `condition` columns. The segment analysis expects a separate `Sample.tsv` with sample names and conditions and a saved segment summary table. Obtain the reviewed copies, including the barcode-to-library mapping and exclusions, before interpreting sample counts or contrast labels. Technical sequencing runs are distinct from biological replicates.
 

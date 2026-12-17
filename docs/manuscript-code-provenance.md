@@ -1,6 +1,6 @@
 # Manuscript code provenance
 
-The reviewed manuscript and figure set were the November 18, 2026 review copies. The exact journal submission package and the commit used for its figures are still unconfirmed. Figure numbering below follows those review copies.
+Figure numbering below follows the November 18, 2026 manuscript and figure review copies held separately from this repository. The Git snapshots document the code reviewed by the authors. The commit used to produce the final figures remains unconfirmed.
 
 | Git snapshot | Evidence |
 | --- | --- |
